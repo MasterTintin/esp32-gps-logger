@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>sample</name>
+<Style id="route"><LineStyle><color>ff0000ff</color><width>4</width></LineStyle></Style>
+<Placemark><name>Route</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>100.5325,13.7384,5.0 100.53248,13.73865,5.0 100.5324,13.7389,5.0 100.53225,13.73915,5.0 100.532,13.7393,5.0 100.53175,13.73935,5.0</coordinates></LineString></Placemark>
+<Placemark><name>Start</name><description>2026-12-07 13:00:00</description><Point><coordinates>100.5325,13.7384,5.0</coordinates></Point></Placemark>
+<Placemark><name>End</name><description>2026-12-07 13:00:25</description><Point><coordinates>100.53175,13.73935,5.0</coordinates></Point></Placemark>
+<Placemark><name>WPT 1</name><description>2026-12-07 13:00:12</description><Point><coordinates>100.53238,13.73895,5.0</coordinates></Point></Placemark>
+</Document></kml>
